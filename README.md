@@ -30,7 +30,7 @@
 | 本地生活/美食/出行 | 滴滴出行 (DiDi) | 待验证 |
 | 电商购物/消费 | 淘宝 (Taobao) | IOS🟢 Android待验证 |
 | 电商购物/消费 | 天猫 (Tmall) | 待验证 |
-| 电商购物/消费 | 拼多多 (Pinduoduo) | 待验证 |
+| 电商购物/消费 | 拼多多 (Pinduoduo) | IOS🔴 Android待验证 |
 | 电商购物/消费 | 京东 (JD.com) | 待验证 |
 | 电商购物/消费 | 闲鱼 (Xianyu) | 待验证 |
 | 音乐 | QQ音乐 | IOS🔴 Android待验证 |
